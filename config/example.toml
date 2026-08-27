@@ -1,0 +1,35 @@
+[automation]
+mode = "dry_run"
+acknowledge_live_submission = false
+
+[storage]
+database_path = "data/plaid_pilot.sqlite3"
+artifact_dir = "data/artifacts"
+
+[limits]
+daily_submissions = 10
+
+[criteria]
+role_families = [
+  "quant research",
+  "quant developer",
+  "algorithmic trading",
+  "quant trader",
+  "hft software engineer",
+  "trading systems engineer",
+  "low-latency c++",
+  "backend software engineer",
+  "market data engineering",
+]
+locations = ["Hyderabad", "Bengaluru", "Chennai", "Mumbai", "Pune"]
+minimum_score = 55
+title_weight = 45
+skills_weight = 35
+team_quality_weight = 20
+skill_keywords = [
+  "python", "c++", "rust", "kdb+", "q", "sql", "market data",
+  "low latency", "electronic trading", "execution", "backtesting",
+  "time series", "fastapi", "postgresql", "docker",
+]
+excluded_companies = []
+excluded_keywords = []
